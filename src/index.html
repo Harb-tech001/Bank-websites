@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="input.css" />
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="bg-orange-200 min-h-screen flex items-center justify-center">
+      <div class="sm:flex-col lg:flex lg:flex-row">
+        <div class="flex-col lg:flex lg:flex-row">
+          <img
+            src="./m507t0003_16june22_icon_safe_box_04.jpg"
+            alt=""
+            class="w-210 h-[100%]"
+          />
+          <!-- <button class="border-2 border-black px-4 py-2"><a href="index.html">Create an account</a></button>
+                <button class="border-2 border-black px-4 py-2"><a href="login.html">Log In</a></button> -->
+        </div>
+        <div
+          class="flex flex-col items-center gap-5 bg-white w-full lg:w-[80%] h-[50%] py-4 rounded-3xl">
+          <h2 class="text-center font-bold text-black capitalize text-3xl">
+            sign up
+          </h2>
+          <!-- <p class="text-center font-bold  text-black capitalize text-sm">Create an account</p> -->
+          <form action="" class="flex flex-col gap-3 w-70 lg:w-70 p-2" id="validateFormm">
+            <input
+              type="text"
+              id="firstname"
+              placeholder="First Name"
+              class="border border-black p-2 rounded w-full hover:bg-amber-100"/>
+            <span id="firstnameError" class="text-red-500 text-xs"></span>
+            <input
+              type="text"
+              id="lastname"
+              placeholder="Last Name"
+              class="border border-black p-2 rounded w-full  hover:bg-amber-100"/>
+            <span id="lastnameError" class="text-red-500 text-xs"></span>
+            <input
+              type="email"
+              id="email"
+              placeholder="Email address"
+              class="border border-black p-2 rounded w-full  hover:bg-amber-100"/>
+            <span id="emailError" class="text-red-500 text-xs"></span>
+            <div
+              class="flex flex-row w-full px-3 py-2 border border-black p-2 rounded  hover:bg-amber-100">
+              <input
+                type="password"
+                placeholder="Password"
+                class=""
+                id="password"/>
+              <div class="mx-5 hidden" id="hideShow" onclick="handleHideShow()">
+                <!-- <i class="fa-solid fa-eye" onclick="toggleHideShow('password', 'eye')" id="eye"></i> -->
+                <i
+                  class="fa-solid fa-eye-slash"
+                  id="eye"
+                  onclick="toggleHideShow('password', 'eye')"></i>
+              </div>
+            </div>
+            <div
+              class="flex flex-row w-full px-3 py-2 border border-black p-2 rounded">
+              <input
+                type="password"
+                placeholder="Confirm password"
+                id="confirmPassword"
+                disabled class="outline-none cursor-not-allowed"/>
+              <div>
+                <div class="mx-5 hidden" id="hideShow2" >
+                  <!-- <i class="fa-solid fa-eye" onclick="toggleHideShow('confirmPassword', 'eye2')"></i> -->
+                  <i
+                    class="fa-solid fa-eye-slash"
+                    onclick="toggleHideShow('confirmPassword', 'eye2')"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3 mt-2">
+              <button class="border-2 border-black px-4 py-2 bg-black text-white hover:text-black hover:bg-white" id="signupForm"> Sign up</button>
+              <div class="flex flex-row justify-between gap-7 items-center">
+                <hr class="w-30" />
+                <p class="">or</p>
+                <hr class="w-30" />
+              </div>
+              <a
+                href="login.html"
+                class="border-2 border-black px-4 py-2 text-center hover:text-white hover:bg-black">Log In</a>
+              <p>
+                Already have an account?
+                <a href="login.html" class="underline">Log in</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="input.css"/>
+  <link rel="stylesheet" href="output.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+<body>
+  <div class="bg-orange-200 min-h-screen flex items-center justify-center">
+    <div class="flex lg:flex lg:flex-row flex-col w-full lg:justify-center lg:content-center">
+      <!-- Left Image Section -->
+      <div class="flex flex-col px-2 lg:px-0">
+        <img src="./m507t0003_16june22_icon_safe_box_04.jpg" alt="safe box" class="w-90 lg:h-100 h-75"/>
+      </div>
+
+      <!-- Login Form Section -->
+      <div class="flex flex-col items-center lg:gap-5 gap-5 bg-white w-full lg:w-[30%] lg:h-[70%] h-[50%] py-8 lg:py-10.5 rounded-t-full">
+        <h2 class="text-center font-bold text-black capitalize text-3xl">Log In</h2>
+        <form class="flex flex-col gap-10 w-64 " onsubmit="return false;">
+          <!-- Email Input -->
+          <input 
+            type="email" 
+            id="login_email" 
+            placeholder="Email address" 
+            class="border border-black p-2 rounded"/>
+
+          <!-- Password Input -->
+          <div class="relative">
+            <input 
+              type="password" 
+              id="login_password" 
+              placeholder="Password" 
+              class="border border-black p-2 rounded w-full"
+            />
+            <!-- Eye Icon (Optional) -->
+            <i 
+              class="fa-solid fa-eye-slash absolute right-3 top-3 cursor-pointer" 
+              id="loginEye" 
+              onclick="toggleHideShow('login_password','loginEye')"
+            ></i>
+          </div>
+
+          <!-- Login Button -->
+          <button 
+            type="button" 
+            id="loginBtn"
+            class="text-white bg-black border-2 border-black px-4 py-2 text-center hover:text-black hover:bg-white">
+            Log In
+          </button>
+        </form>
+        <p class="float-right text-amber-700 border-2 border-black p-1 hover:border-amber-700"><a href="index.html">Go back</a></p>
+       </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
